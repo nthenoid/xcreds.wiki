@@ -1,7 +1,7 @@
-To manage your modified version of a GitHub project and incorporate updates from the original "main" branch, follow these steps:
-1. Fork the original repository:
-* On GitHub, navigate to the original project's repository.
-* Click the "Fork" button in the top right corner. This creates a copy of the repository under your GitHub account.
+To manage your modified version of a GitHub project and incorporate updates from the original "main" branch, follow these steps:  
+1. Fork the original repository:  
+* On GitHub, navigate to the original project's repository.  
+* Click the "Fork" button in the top right corner. This creates a copy of the repository under your GitHub account.  
 
 2. Clone your forked repository locally:
 *On your forked repository page, click the "Code" button and copy the URL (HTTPS or SSH).
